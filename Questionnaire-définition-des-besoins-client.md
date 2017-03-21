@@ -14,6 +14,9 @@ Visuel de la page d’accueil :
 Y-a-t’il des droits particuliers aux utilisateurs ?  
 Qui peut poser un question ?  
 Si l’utilisateur peut poser une question, inscription nécéssaire avant ou pas ?  
+Gestion de la Documentation ? oui / non
+
+Quelle fonctionnalité attendue ?
 
 ## Questionnaire Philippe
 
@@ -40,7 +43,3 @@ Si l’utilisateur peut poser une question, inscription nécéssaire avant ou pa
 * Quels sont les personnes ressources pour le projet ? (Product owner, Scrum master, Fonctionnels)
 
 * Qui rédige les récits utilisateurs (User stories) ainsi que les règles de gestion ?
-
-Gestion de la Documentation ? oui / non
-
-Quelle fonctionnalité attendue ?
