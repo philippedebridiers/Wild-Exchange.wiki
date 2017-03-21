@@ -4,10 +4,10 @@
 
 ## Fonctionnel
 
-* [[Questionnaire définition des besoins client]]
-* [[Wireframe]]
+ # [[Questionnaire définition des besoins client]]
+ # [[Wireframe]]
 
 ## Technique
 
-* [Aide Markdown](https://fr.wikipedia.org/wiki/Aide:Syntaxe_(wikicode))
-* [[Procédure Git]]
+ # [Aide Markdown](https://fr.wikipedia.org/wiki/Aide:Syntaxe_(wikicode))
+ # [[Procédure Git]]
