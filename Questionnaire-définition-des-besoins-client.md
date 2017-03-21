@@ -28,7 +28,7 @@ Quelle fonctionnalité attendue ?
 
 * Existe t-il une application Web qui se rapproche de votre besoin ? (Source d'inspiration)
 
-* Comment le service de l'application va être rendu ? (COMMENT => Liste des fonctionnalités)
+* Comment le service de l'application va être rendu ? (COMMENT => Liste des fonctionnalités => ex : gestion documentation)
 
 * Avez-vous des pré-requis concernant l'interface graphique ? (charte graphique, disposition des éléments, etc)
 
