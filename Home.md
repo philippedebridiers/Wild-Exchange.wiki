@@ -1,13 +1,13 @@
-=Welcome to the Stack Wild project wiki!=
+# Welcome to the Stack Wild project wiki!
 
-==Présentation du projet==
+## Présentation du projet
 
-==Fonctionnel==
+## Fonctionnel
 
-# [[Questionnaire définition des besoins client]]
-# [[Wireframe]]
+1. [[Questionnaire définition des besoins client]]
+2. [[Wireframe]]
 
-==Technique==
+## Technique
 
-# [Aide Markdown](https://fr.wikipedia.org/wiki/Aide:Syntaxe_(wikicode))
-# [[Procédure Git]]
+1. [Aide Markdown](https://fr.wikipedia.org/wiki/Aide:Syntaxe_(wikicode))
+2. [[Procédure Git]]1. 
