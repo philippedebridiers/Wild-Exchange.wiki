@@ -1,5 +1,5 @@
 {| class="wikitable centre"
-|+ Tableau
+|+ Product Backlog
 |-
 ! scope=col | Priorité
 ! scope=col | Fonctionnalités
@@ -7,7 +7,29 @@
 ! scope=col | Story points
 ! scope=col | Estimation en heures
 |-
-| test || test || test || test || test
+| || Menu de navigation || || || 
+|-
+| || Page d'accueil || || || 
+|-
+| || Bas de page || || || 
+|-
+| || Page de connection || || || 
+|-
+| || Page d'inscription || || || 
+|-
+| || Page profil utilisateur || || || 
+|-
+| || Page ajout question || || || 
+|-
+| || Page question / réponse || || || 
+|-
+| || Moteur de recherche || || || 
+|-
+| || Ajout d'une réponse || || || 
+|-
+| || Validation de la réponse || || || 
+|-
+| || Notification mail || || || 
 |-
 |}
 
