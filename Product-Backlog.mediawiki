@@ -23,13 +23,15 @@
 |-
 | indéfinie || Page question / réponse || En tant qu'utilisateur, je souhaite pouvoir accéder au fil complet d'une question avec ses réponses afin de pouvoir approfondir mes connaissances sur une question déjà traitée. || indéfinie || indéfinie 
 |-
-| indéfinie || Moteur de recherche || En tant qu'utilisateur, je souhaite pouvoir rechercher une question sur un sujet précis afin de  || indéfinie || indéfinie 
+| indéfinie || Moteur de recherche || En tant qu'utilisateur, je souhaite pouvoir rechercher une question sur un sujet précis afin de trouver rapidement des informations. || indéfinie || indéfinie 
 |-
-| indéfinie || Ajout d'une réponse || indéfinie || indéfinie || indéfinie 
+| indéfinie || Ajout d'une réponse || En tant qu'utilisateur, je souhaite pouvoir répondre à une question et illustrer ma réponse (exemple de morceau de code, image ou url de site) afin de partager mes connaissances || indéfinie || indéfinie 
 |-
-| indéfinie || Validation de la réponse || indéfinie || indéfinie || indéfinie 
+| indéfinie || Validation de la réponse || En tant qu'utilisateur, je souhaite pouvoir valider la réponse d'un autre utilisateur afin de montrer que je suis d'accord avec sa solution ou son explication. || indéfinie || indéfinie 
 |-
-| indéfinie || Notification mail || indéfinie || indéfinie || indéfinie 
+| indéfinie || Notification mail inscription || En tant qu'utilisateur, je souhaite recevoir par mail une confirmation de mon inscription au site Wild Exchange avec un lien de confirmation. || indéfinie || indéfinie 
+|-
+| indéfinie || Notification mail réponse || En tant qu'utilisateur, je souhaite pouvoir choisir de recevoir par mail une notification de réponse à une question que j'ai posé. || indéfinie || indéfinie 
 |-
 |}
 
