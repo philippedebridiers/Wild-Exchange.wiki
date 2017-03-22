@@ -11,9 +11,9 @@
 |-
 | indéfinie || Page d'accueil || En tant qu'utilisateur, je souhaite visualiser sur la page d'accueil les dernières questions posées et pouvoir choisir d'autres critères d'affichage. || indéfinie || indéfinie 
 |-
-| indéfinie || Bas de page || indéfinie || indéfinie || indéfinie 
+| indéfinie || Bas de page || En tant qu'utilisateur, je souhaite visualiser le plan du site ainsi que les mentions légales sur le bas de page || indéfinie || indéfinie 
 |-
-| indéfinie || Page de connection || indéfinie || indéfinie || indéfinie 
+| indéfinie || Page de connection || En tant qu'utilisateur, je souhaite pouvoir me connecter au site afin de pouvoir poser ou répondre à des questions || indéfinie || indéfinie 
 |-
 | indéfinie || Page d'inscription || indéfinie || indéfinie || indéfinie 
 |-
