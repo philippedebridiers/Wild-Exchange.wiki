@@ -4,12 +4,12 @@ Le but de cet outil est le référencement structuré du partage de connaissance
 
 * P : Pourquoi souhaitez-vous créer une application Web ? (POURQUOI => Parce que ...)
 
-Actuellement, seul le chat Mattermost permet un partage de connaissance entre les différents utilisateurs.
+Actuellement, seul le chat Mattermost permet un partage de connaissance entre les différents utilisateurs.  
 Cet outil ne permet de classifier les questions sous différentes thématiques et donc de retrouver l'information rapidement.
 
 * P : Pour qui est destiné cette application Web ? Quels sont les utilisateurs ? (QUI => Environnement, acteur(s))
 
-Visiteur (utilisateur non connecté)
+Visiteur (utilisateur non connecté)  
 Abonné (utilisateur connecté)
 
 * P : Existe t-il une application Web qui se rapproche de votre besoin ? (Source d'inspiration)
@@ -18,12 +18,12 @@ StackOverflow
 
 * P : Comment le service de l'application va être rendu ? (COMMENT => Liste des fonctionnalités => ex : gestion documentation)
 
-Accès visiteur : Page d'accueil avec le listing des questions et des réponses
+Accès visiteur : Page d'accueil avec le listing des questions et des réponses  
 Accès Abonné : Accès visiteur + possibilité de poser des questions et de répondre à des questions.
 
 * A : Avez-vous des pré-requis concernant l'interface graphique ? (charte graphique, disposition des éléments, etc)
 
-Charte wild code school
+Charte wild code school  
 Photos et logos mis à disposition sur le drive lundi 27 mars 2017
 
 * A : L'application doit-elle être accessible depuis n'importe quel support ? (navigateur, tablette, smartphone)
