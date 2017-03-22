@@ -26,3 +26,6 @@ Menu de navigation ; Page d'accueil ; Footer ; Page de connection de l'utilisate
 
 Accès visiteur : Page d'accueil avec le listing des questions et des réponses  
 Accès Abonné : Accès visiteur + possibilité de poser des questions et de répondre à des questions.
+***
+
+***
