@@ -1,4 +1,4 @@
-# Welcome to the Wild Exchange project wiki!
+# Welcome to the Wild Exchange Project Wiki!
 
 ## Présentation du projet
 
