@@ -1,4 +1,4 @@
-# Welcome to the Stack Wild project wiki!
+# Welcome to the Wild Exchange project wiki!
 
 ## Présentation du projet
 
