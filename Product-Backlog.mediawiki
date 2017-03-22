@@ -7,9 +7,9 @@
 ! scope=col | Story points
 ! scope=col | Estimation en heures
 |-
-| indéfinie || Menu de navigation || indéfinie || indéfinie || indéfinie 
+| indéfinie || Menu de navigation || En tant qu'utilisateur, je souhaite accéder aux différentes pages du site et effectuer des recherches de sujet par le biais d'un menu de navigation. || indéfinie || indéfinie 
 |-
-| indéfinie || Page d'accueil || indéfinie || indéfinie || indéfinie 
+| indéfinie || Page d'accueil || En tant qu'utilisateur, je souhaite visualiser sur la page d'accueil les dernières questions posées et pouvoir choisir d'autres critères d'affichage. || indéfinie || indéfinie 
 |-
 | indéfinie || Bas de page || indéfinie || indéfinie || indéfinie 
 |-
