@@ -7,6 +7,7 @@
 1. [[Les dates du projet]]
 2. [[Questionnaire définition des besoins client]]
 3. [[Wireframe]]
+4. [[Product Backlog]]
 
 ## Technique
 
