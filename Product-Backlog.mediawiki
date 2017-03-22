@@ -9,7 +9,7 @@
 |-
 | indéfinie || Menu de navigation || En tant qu'utilisateur, je souhaite accéder aux différentes pages du site et effectuer des recherches de sujet par le biais d'un menu de navigation. || indéfinie || indéfinie 
 |-
-| indéfinie || Page d'accueil || En tant qu'utilisateur, je souhaite visualiser sur la page d'accueil les dernières questions posées et pouvoir choisir d'autres critères d'affichage. || indéfinie || indéfinie 
+| indéfinie || Page d'accueil || En tant qu'utilisateur, je souhaite visualiser sur la page d'accueil les dernières questions posées et pouvoir choisir d'autres critères de filtre. || indéfinie || indéfinie 
 |-
 | indéfinie || Bas de page || En tant qu'utilisateur, je souhaite visualiser le plan du site ainsi que les mentions légales sur le bas de page. || indéfinie || indéfinie 
 |-
