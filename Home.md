@@ -12,4 +12,4 @@
 ## Technique
 
 1. [Aide Markdown](https://fr.wikipedia.org/wiki/Aide:Syntaxe_(wikicode))
-2. [[Procédure Git]]1. 
+2. [[Procédure Git]]
