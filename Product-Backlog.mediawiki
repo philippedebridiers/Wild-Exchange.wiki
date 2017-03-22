@@ -9,27 +9,27 @@
 |-
 | indéfinie || Menu de navigation || indéfinie || indéfinie || indéfinie 
 |-
-| || Page d'accueil || || || 
+| indéfinie || Page d'accueil || indéfinie || indéfinie || indéfinie 
 |-
-| || Bas de page || || || 
+| indéfinie || Bas de page || indéfinie || indéfinie || indéfinie 
 |-
-| || Page de connection || || || 
+| indéfinie || Page de connection || indéfinie || indéfinie || indéfinie 
 |-
-| || Page d'inscription || || || 
+| indéfinie || Page d'inscription || indéfinie || indéfinie || indéfinie 
 |-
-| || Page profil utilisateur || || || 
+| indéfinie || Page profil utilisateur || indéfinie || indéfinie || indéfinie 
 |-
-| || Page ajout question || || || 
+| indéfinie || Page ajout question || indéfinie || indéfinie || indéfinie 
 |-
-| || Page question / réponse || || || 
+| indéfinie || Page question / réponse || indéfinie || indéfinie || indéfinie 
 |-
-| || Moteur de recherche || || || 
+| indéfinie || Moteur de recherche || indéfinie || indéfinie || indéfinie 
 |-
-| || Ajout d'une réponse || || || 
+| indéfinie || Ajout d'une réponse || indéfinie || indéfinie || indéfinie 
 |-
-| || Validation de la réponse || || || 
+| indéfinie || Validation de la réponse || indéfinie || indéfinie || indéfinie 
 |-
-| || Notification mail || || || 
+| indéfinie || Notification mail || indéfinie || indéfinie || indéfinie 
 |-
 |}
 
