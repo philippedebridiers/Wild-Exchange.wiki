@@ -1,24 +1,14 @@
-{| class="wikitable centre" width="80%"
+{| class="wikitable centre"
 |+ Tableau
 |-
-! scope=col | Colonne 1
-! scope=col | Colonne 2
-! scope=col | Colonne 3
+! scope=col | Priorité
+! scope=col | Fonctionnalités
+! scope=col | Users stories
+! scope=col | Story points
+! scope=col | Estimation en heures
 |-
-| width="33%" |
-Contenu 1
-| width="34%" |
-Contenu 2
-| width="33%" rowspan="2" |
-Contenu 5
+| width="33%" | Contenu 1
 |-
-| width="33%" |
-Contenu 3
-| width="34%" |
-Contenu 4
-|-
-| align="center" colspan="3" |
-Ligne 1
 |}
 
 
