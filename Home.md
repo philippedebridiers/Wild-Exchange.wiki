@@ -4,8 +4,9 @@
 
 ## Fonctionnel
 
-1. [[Questionnaire définition des besoins client]]
-2. [[Wireframe]]
+1. [[Les dates du projet]]
+2. [[Questionnaire définition des besoins client]]
+3. [[Wireframe]]
 
 ## Technique
 
