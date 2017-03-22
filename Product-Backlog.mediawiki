@@ -7,7 +7,7 @@
 ! scope=col | Story points
 ! scope=col | Estimation en heures
 |-
-| || Menu de navigation || || || 
+| indéfinie || Menu de navigation || || || 
 |-
 | || Page d'accueil || || || 
 |-
