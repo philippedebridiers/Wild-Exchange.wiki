@@ -11,19 +11,19 @@
 |-
 | indéfinie || Page d'accueil || En tant qu'utilisateur, je souhaite visualiser sur la page d'accueil les dernières questions posées et pouvoir choisir d'autres critères d'affichage. || indéfinie || indéfinie 
 |-
-| indéfinie || Bas de page || En tant qu'utilisateur, je souhaite visualiser le plan du site ainsi que les mentions légales sur le bas de page || indéfinie || indéfinie 
+| indéfinie || Bas de page || En tant qu'utilisateur, je souhaite visualiser le plan du site ainsi que les mentions légales sur le bas de page. || indéfinie || indéfinie 
 |-
-| indéfinie || Page de connection || En tant qu'utilisateur, je souhaite pouvoir me connecter au site afin de pouvoir poser ou répondre à des questions || indéfinie || indéfinie 
+| indéfinie || Page de connection || En tant qu'utilisateur, je souhaite pouvoir me connecter au site afin de pouvoir poser ou répondre à des questions. || indéfinie || indéfinie 
 |-
-| indéfinie || Page d'inscription || indéfinie || indéfinie || indéfinie 
+| indéfinie || Page d'inscription || En tant qu'utilisateur, je souhaite pouvoir m'inscrire sur le site afin de pouvoir poser ou répondre à des questions. || indéfinie || indéfinie 
 |-
-| indéfinie || Page profil utilisateur || indéfinie || indéfinie || indéfinie 
+| indéfinie || Page profil utilisateur || En tant qu'utilisateur, je souhaite pouvoir modifier mes informations de profil afin d'actualiser mes données personnelles. || indéfinie || indéfinie 
 |-
-| indéfinie || Page ajout question || indéfinie || indéfinie || indéfinie 
+| indéfinie || Page ajout question || En tant qu'utilisateur, je souhaite pouvoir poser une question et illustrer celle-ci (exemple de morceau de code, image ou url de site) afin d'approfondir mes connaissances. || indéfinie || indéfinie 
 |-
-| indéfinie || Page question / réponse || indéfinie || indéfinie || indéfinie 
+| indéfinie || Page question / réponse || En tant qu'utilisateur, je souhaite pouvoir accéder au fil complet d'une question avec ses réponses afin de pouvoir approfondir mes connaissances sur une question déjà traitée. || indéfinie || indéfinie 
 |-
-| indéfinie || Moteur de recherche || indéfinie || indéfinie || indéfinie 
+| indéfinie || Moteur de recherche || En tant qu'utilisateur, je souhaite pouvoir rechercher une question sur un sujet précis afin de  || indéfinie || indéfinie 
 |-
 | indéfinie || Ajout d'une réponse || indéfinie || indéfinie || indéfinie 
 |-
