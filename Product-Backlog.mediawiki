@@ -34,6 +34,3 @@
 | indéfinie || Notification mail réponse || En tant qu'utilisateur, je souhaite pouvoir choisir de recevoir par mail une notification de réponse à une question que j'ai posé. || indéfinie || indéfinie 
 |-
 |}
-
-Accès visiteur : Page d'accueil avec le listing des questions et des réponses  
-Accès Abonné : Accès visiteur + possibilité de poser des questions et de répondre à des questions.
