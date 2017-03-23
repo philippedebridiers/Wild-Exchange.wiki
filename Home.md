@@ -11,5 +11,5 @@
 
 ## Technique
 
-1. [Aide Markdown](https://fr.wikipedia.org/wiki/Aide:Syntaxe_(wikicode))
+1. [Aide Markdown](https://guides.github.com/features/mastering-markdown)
 2. [[Procédure Git]]
