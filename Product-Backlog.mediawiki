@@ -1,7 +1,6 @@
 Priorité | Fonctionnalités | Users stories | Story points | Estimation en heures
 -------- | --------------- | ------------- | ------------ | --------------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second colu
+Content from cell 1 | Content from cell 2 | | | 
 
 
 {| class="wikitable centre"
