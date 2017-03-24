@@ -15,4 +15,24 @@ Ces branches de développement (feature) permettent de travailler de manière d�
 
 Une branche de développement (feature) est créée à partir de la branche "development" et sera, une fois terminée, mergée dans la branche "development" par le biais d'une pull request sur le repository central afin d'effectuer une revue par les autres développeurs.
 
-# 
+# Comment procéder
+
+## Création d'une branche de développement spécifique
+
+`$ git checkout -b feature/foo development`  
+Cette ligne de commande créée une branche "feature/foo" basée sur l'état actuel de la branche développement.
+
+## Création de commit sur les branches de développement spécifique
+
+Généralement, on effectue un commit lorsqu'une modification ou une correction de bug a été effectuée et testée.  
+
+Sur la branche de développement spécifique où l'on a apporté des modifications faire :  
+
+`$ git status`  
+Cette ligne de commande affiche les fichiers qui ont été modifiés  
+`$ git add [nom du fichier 1] [nom du fichier 2]`  
+Cette ligne de commande ajoute les fichiers au futur commit
+`$ git commit -m "Mettre une message claire des modifications apportées"`  
+Cette ligne créée un commit sur la branche de développement spécifique
+
+##  
