@@ -13,6 +13,4 @@ Dans la branche "development” nous allons donc faire de multiples commits pour
 
 Ces branches de développement (feature) permettent de travailler de manière détachée du reste de l’équipe ce qui permet d'appliquer vos modification sur la branche “development” qu’une fois qu'elles sont satisfaisantes et par la même occasion de ne pas polluer les collègues.
 
-On peut vouloir commencer à développer une fonctionnalité qui ne sera appliquée qu’à la release N+1, la branche de feature est donc dans ce cas l’unique solution puisque tout ce qui est dans develop est considéré comme faisant partie intégrante de la prochaine release.
-
-Une branche de développement est créée à partir de “develop” et sera, une fois terminée, mergée dans “develop”. Ce type de branche reste généralement locale à la machine du développeur qui fini par la merger dans “develop” le moment voulu. Il reste toutefois des cas où ces branches de feature sont partagées sur le dépôt central pour une revue par les autres développeurs.
+Une branche de développement (feature) est créée à partir de la branche "development" et sera, une fois terminée, mergée dans la branche "development" par le biais d'une pull request sur le repository central afin d'effectuer une revue par les autres développeurs.
