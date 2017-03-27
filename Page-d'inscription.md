@@ -7,6 +7,7 @@ En tant qu'utilisateur, je souhaite pouvoir m'inscrire sur le site afin de pouvo
 * Champ prénom
 * Champ email
 * Champ mot de passe
+* Champ confirmation du mot de passe
 * Bouton s'incrire
 
 
