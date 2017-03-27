@@ -8,7 +8,8 @@
 2. [[Questionnaire définition des besoins client]]
 3. [[Wireframe]]
 4. [[Product Backlog]]
-    1. [[Connexion utilisateur]]
+    1. [[Page de connexion]]
+    2. [[Page d'inscription]] 
 
 ## Technique
 
