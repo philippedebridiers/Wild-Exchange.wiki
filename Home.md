@@ -10,6 +10,9 @@
 4. [[Product Backlog]]
     1. [[Page de connexion]]
     2. [[Page d'inscription]] 
+    3. [[Page profil]]
+    4. [[Mot de passe oublié]]
+
 
 ## Technique
 
