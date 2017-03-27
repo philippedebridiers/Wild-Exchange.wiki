@@ -1,4 +1,4 @@
-# Récit d'utilisateur : 
+# Récit Utilisateur : 
 En tant qu'utilisateur, je souhaite pouvoir me connecter au site afin de pouvoir poser/répondre à des questions.  
 
 # Besoin utilisateur :  
