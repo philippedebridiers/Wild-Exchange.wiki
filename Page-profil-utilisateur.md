@@ -14,17 +14,17 @@ En tant qu'utilisateur, je souhaite pouvoir modifier mes informations de profil 
 * Champ url profil tweeter
 * Champ url profil github
 * Champ centres d'intérêts (Catégories)
-* Profil utilisateur
+* Liste déroulante Profil utilisateur
     * Elève
-        * Ville de l'école
+        * Champ Ville de l'école
     * Ancien élève
-        * Poste
-        * Entreprise
-        * Ville de l'école
+        * Champ Poste
+        * Champ Entreprise
+        * Champ Ville de l'école
     * Staff formateur
-        * Ville de l'école
+        * Champ Ville de l'école
     * Staff manager et autre
-        * Ville de l'école
+        * Champ Ville de l'école
 
 # Critère de validation
 
