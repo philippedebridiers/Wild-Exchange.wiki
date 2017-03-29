@@ -10,9 +10,20 @@
 4. [[Product Backlog]]
     1. [[Page de connexion]]
     2. [[Page d'inscription]] 
-    3. [[Page profil]]
+    3. [[Page profil utilisateur]]
     4. [[Mot de passe oublié]]
-
+    5. [[Menu de navigation]]
+    6. [[Page d'accueil]]
+    7. [[Bas de page]]
+    8. [[Page ajout question]]
+    9. [[Page Question / Réponse]]
+    10. [[Moteur de recherche]]
+    11. [[Ajout d'une réponse]]
+    12. [[Validation de la réponse]]
+    13. [[Notification mail inscription]]
+    14. [[Notification mail réponse]]
+    15. [[Page catégories]]
+    16. [[Page utilisateurs]]
 
 ## Technique
 
