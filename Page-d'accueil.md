@@ -9,6 +9,11 @@ En tant qu'utilisateur, je souhaite visualiser sur la page d'accueil les derniè
     * Par vote
     * Par intérêt (choix par défaut)
     * Par catégorie
+* Affichage du nombre de réponses associées à la question.
+* Affichage du nombre de votes associés à la question.
+* Affichage du nombre de vues associées à la question.
+* Affichage du ou des tags associés à la question.
+* Affichage du label validée associé à la question validée.
 
 # Critère de validation
 
@@ -17,4 +22,8 @@ En tant qu'utilisateur, je souhaite visualiser sur la page d'accueil les derniè
 * Je choisi un autre critère de filtre.
     * Je visualise les questions correspondants au critère de filtre choisi.
 * Je clique sur le titre de la question.
+    * Je suis redirigé sur la page Question / Réponse de la question sélectionnée.
+* Je clique sur un tag associé à une question.
+    * Je visualise uniquement les questions associées au tag choisi
+* Je clique sur le nombre de réponses, le nombre de votes ou le nombre de vue associé à une question.
     * Je suis redirigé sur la page Question / Réponse de la question sélectionnée.
