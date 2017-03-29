@@ -14,6 +14,7 @@ En tant qu'utilisateur, je souhaite visualiser sur la page d'accueil les derniè
 * Affichage du nombre de vues associées à la question.
 * Affichage du ou des tags associés à la question.
 * Affichage du label validée associé à la question validée.
+* Bouton poser une question
 
 # Critère de validation
 
@@ -24,6 +25,8 @@ En tant qu'utilisateur, je souhaite visualiser sur la page d'accueil les derniè
 * Je clique sur le titre de la question.
     * Je suis redirigé sur la page Question / Réponse de la question sélectionnée.
 * Je clique sur un tag associé à une question.
-    * Je visualise uniquement les questions associées au tag choisi
+    * Je visualise uniquement les questions associées au tag choisi.
 * Je clique sur le nombre de réponses, le nombre de votes ou le nombre de vue associé à une question.
     * Je suis redirigé sur la page Question / Réponse de la question sélectionnée.
+* Je clique sur le bouton poser une question.
+    * Je suis redirigé sur la page ajout question.
