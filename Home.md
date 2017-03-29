@@ -25,6 +25,7 @@
     15. [[Page catégories]]
     16. [[Page utilisateurs]]
     17. [[Page ajout d'une catégorie]]
+    18. [[Vote d'une réponse]]
 
 ## Technique
 
