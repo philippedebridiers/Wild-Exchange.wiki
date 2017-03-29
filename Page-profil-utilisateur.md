@@ -21,11 +21,10 @@ En tant qu'utilisateur, je souhaite pouvoir modifier mes informations de profil 
         * Poste
         * Entreprise
         * Ville de l'école
-    * Staff
-        * Formateur
-            * Ville de l'école
-        * Manager et autre
-            * Ville de l'école
+    * Staff formateur
+        * Ville de l'école
+    * Staff manager et autre
+        * Ville de l'école
 
 # Critère de validation
 
