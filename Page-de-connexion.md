@@ -1,13 +1,13 @@
-# Récit Utilisateur : 
+# Récit Utilisateur
 En tant qu'utilisateur, je souhaite pouvoir me connecter au site afin de pouvoir poser/répondre à des questions.  
 
-# Besoin utilisateur :  
+# Besoin utilisateur
 * Champ mail
-*  Champ mot de passe
+* Champ mot de passe
 * Fenêtre modale
-*  Lien mot de passe oublié  
+* Lien mot de passe oublié  
 
-# Critère de validation :  
+# Critère de validation
 
 * Je me connecte avec un utilisateur non inscrit.
     * Un message d'erreur s'affiche et la fenêtre modale reste ouverte
