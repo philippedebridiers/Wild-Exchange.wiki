@@ -1,15 +1,15 @@
-# Récit utilisateur :  
+# Récit utilisateur
+
 En tant qu'utilisateur, je souhaite pouvoir m'inscrire sur le site afin de pouvoir poser/répondre à des questions.  
 
-# Besoin Utilisateur :
+# Besoin Utilisateur
+
 * Fenêtre modale
 * Champ nom
 * Champ prénom
 * Champ email
 * Champ mot de passe
 * Champ confirmation du mot de passe
-* Bouton s'incrire
-
 
 # Critère de validation  
 * L'ensemble des champs sont renseignés correctement et l'utilisateur clique sur le bouton s'inscrire.
