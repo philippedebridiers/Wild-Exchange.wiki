@@ -24,6 +24,7 @@
     14. [[Notification mail réponse]]
     15. [[Page catégories]]
     16. [[Page utilisateurs]]
+    17. [[Page ajout d'une catégorie]]
 
 ## Technique
 
