@@ -8,9 +8,13 @@ En tant qu'utilisateur, je souhaite pouvoir me connecter au site afin de pouvoir
 *  Lien mot de passe oublié  
 
 # Critère de validation :  
-* 1er cas : je me connecte avec un utilisateur non inscrit -> retour : message d'erreur
-* 2e cas : je me connecte avec un utilisateur inscrit -> retour : fenêtre modale se ferme et envoi sur la page d'accueil avec son nom d'utilisateur.  
-* 3e cas : mot de passe oublié, fenêtre modale de connexion se ferme et la fenêtre modale de mot de passe oublié s'ouvre.  
+
+* Je me connecte avec un utilisateur non inscrit.
+    * Un message d'erreur s'affiche et la fenêtre modale reste ouverte
+* Je me connecte avec un utilisateur inscrit.
+    * La fenêtre modale se ferme, l'utilisateur est connecté et est redirigé sur la page d'accueil avec son nom d'utilisateur inscrit.  
+* Je clique sur le lien mot de passe oublié.
+    * La fenêtre modale de connexion se ferme et la fenêtre modale de mot de passe oublié s'ouvre.  
 
 
 
