@@ -26,6 +26,7 @@
     16. [[Page utilisateurs]]
     17. [[Page ajout d'une catégorie]]
     18. [[Vote d'une réponse]]
+    19. [[Signaler contenu abusif]]
 
 ## Technique
 
