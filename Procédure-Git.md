@@ -52,3 +52,7 @@ Si des conflits sont présents, il faut les corriger puis :
 `$ git commit -m "Résolution du conflit pour [blabla]"`  
 `$ git push`  
 Cette ligne permet d'envoyer le travail sur la branche distante feature/foo. Après cela il faudra créer une pull request directement dans Github.
+
+# Install GitKraken
+
+[How to install GitKraken](https://support.gitkraken.com/how-to-install)
