@@ -9,5 +9,7 @@
         * Page profil
         * Page inscription
         * Page mot de passe oublié
-        * Page accueil
-* Vendredi 28 avril 2017 : Livraison finale du produit
+        * Page accueil  
+* Lundi 3 Avril 2017 : Envoi du devis  
+* Vendredi 28 avril 2017 : Livraison finale du produit  
+
