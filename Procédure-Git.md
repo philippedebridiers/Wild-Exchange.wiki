@@ -42,13 +42,13 @@ Après avoir terminé un développement spécifique, il faut l'intégré dans la
 `$ git checkout development`  
 Cette ligne de commande permet de changer de branche  
 `$ git pull origin development`  
-`$ git merge feature/foo  
+`$ git merge feature/foo`  
 Les deux lignes ci-dessus permet de synchroniser la branche locale development avec la branche distante development, de merger la branche locale feature/foo dans la branche locale development afin de faire apparaître d'éventuels conflits.  
 
 Si des conflits sont présents, il faut les corriger puis :  
 
 `$ git checkout feature/foo`  
 `$ git add [nom du fichier 1] [nom du fichier 2]`  
-`$ git commit -m "Résolution du conflit pour [blabla]"  
+`$ git commit -m "Résolution du conflit pour [blabla]"`  
 `$ git push`  
 Cette ligne permet d'envoyer le travail sur la branche distante feature/foo. Après cela il faudra créer une pull request directement dans Github.
