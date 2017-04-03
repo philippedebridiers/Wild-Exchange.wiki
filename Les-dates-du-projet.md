@@ -10,6 +10,6 @@
         * Page inscription
         * Page mot de passe oublié
         * Page accueil  
-* Lundi 3 Avril 2017 : Envoi du devis  
+* Lundi 3 Avril 2017 : Envoi du devis  [Devis](https://drive.google.com/open?id=0B-EKPToRQumbS0FYcFZMcjVBSnc)
 * Vendredi 28 avril 2017 : Livraison finale du produit  
 
