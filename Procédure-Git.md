@@ -33,7 +33,7 @@ Cette ligne de commande affiche les fichiers qui ont été modifiés
 `$ git add [nom du fichier 1] [nom du fichier 2]`  
 Cette ligne de commande ajoute les fichiers au futur commit  
 `$ git commit -m "Mettre une message claire des modifications apportées"`  
-Cette ligne créée un commit sur la branche de développement spécifique
+Cette ligne créée un commit sur la branche de développement spécifique  
 
 ##  Pousser les nouveaux développement
 
@@ -41,14 +41,14 @@ Après avoir terminé un développement spécifique, il faut l'intégré dans la
 
 `$ git checkout development`  
 Cette ligne de commande permet de changer de branche  
-`$ git pull origin development`
+`$ git pull origin development`  
 `$ git merge feature/foo  
 Les deux lignes ci-dessus permet de synchroniser la branche locale development avec la branche distante development, de merger la branche locale feature/foo dans la branche locale development afin de faire apparaître d'éventuels conflits.  
 
 Si des conflits sont présents, il faut les corriger puis :  
 
-`$ git checkout feature/foo`
+`$ git checkout feature/foo`  
 `$ git add [nom du fichier 1] [nom du fichier 2]`  
-`$ git commit -m "Résolution du conflit pour [blabla]"
+`$ git commit -m "Résolution du conflit pour [blabla]"  
 `$ git push`  
 Cette ligne permet d'envoyer le travail sur la branche distante feature/foo. Après cela il faudra créer une pull request directement dans Github.
